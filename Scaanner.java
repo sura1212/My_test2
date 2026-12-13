@@ -1,0 +1,6 @@
+/**
+ * Scaanner
+ */
+public class Scaanner {
+
+}
